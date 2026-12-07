@@ -1,4 +1,4 @@
-# Belajar Golang Santri Koding
+# Belajar Golang Santri K
 
 ## 📌 Tentang Repository
 
@@ -78,3 +78,6 @@ Susunan file dan folder akan disesuaikan dengan perkembangan materi agar lebih m
 - [Go by Example](https://gobyexample.com/)
 - [SantriKoding](https://santrikoding.com/)
 
+---
+
+**Belajar, mencoba, memahami, dan terus berkembang.**
